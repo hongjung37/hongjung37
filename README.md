@@ -14,7 +14,6 @@ I build small, practical AI tools around things I actually care about: anime, fi
 | [**Photo Culling AI**](https://github.com/ai-ocst-team/ai-studio-week09) | Team project that picks the best shot from a set and explains why ([live demo](https://photo-grader.streamlit.app/)) | Python · Streamlit · Claude |
 | [**Cascade Labeler**](https://github.com/hongjung37/cascade-labeler-studio) | Sorts messy photo folders with cheap models first, escalating only the unclear shots | Python · SQLite |
 | [**Chino Study Notes**](https://github.com/hongjung37/chino-study-notes) | Turns lecture PDFs into interactive HTML study notes with quizzes and math | Python · KaTeX · Mermaid |
-| [**army_programming**](https://github.com/hongjung37/army_programming) | C++ problem solving from my R.O.K.A. service | C++ |
 
 ### Toolkit
 
